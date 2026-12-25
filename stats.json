@@ -1,0 +1,520 @@
+{
+  "built_at": "2026-12-25 22:57 UTC",
+  "window": "2026-12-20 00:02 to 2026-12-26 09:52 (Sydney)",
+  "snapshots": 1616,
+  "network": {
+    "n": 571950,
+    "on_time": 66.2,
+    "early": 26.1,
+    "late": 7.6,
+    "mean_late_min": 1.63
+  },
+  "southwest_link_in_window": 0.0,
+  "published_period": "Aug 2026",
+  "cbd_vs_elsewhere": {
+    "CBD": {
+      "n": 116208,
+      "on_time": 71.6,
+      "early": 23.3,
+      "late": 5.0,
+      "mean_late_min": 1.21,
+      "speed_kmh": 11.6,
+      "share_readings": 20.3,
+      "share_burden": 15.1
+    },
+    "Elsewhere": {
+      "n": 455742,
+      "on_time": 64.8,
+      "early": 26.8,
+      "late": 8.3,
+      "mean_late_min": 1.73,
+      "speed_kmh": 20.1,
+      "share_readings": 79.7,
+      "share_burden": 84.9
+    }
+  },
+  "hotspots_average_delay": [
+    {
+      "n": 207,
+      "value": 4.42824024827345,
+      "mean": 4.468840579710145,
+      "sum": 925.05,
+      "stationary_pct": 22.7,
+      "name": "Sydney Rd at West St",
+      "lat": -33.79395,
+      "lon": 151.26023
+    },
+    {
+      "n": 234,
+      "value": 3.92235071225355,
+      "mean": 3.951780626780627,
+      "sum": 924.7166666666667,
+      "stationary_pct": 19.7,
+      "name": "Royal Hospital for Women Park",
+      "lat": -33.88201,
+      "lon": 151.2254
+    },
+    {
+      "n": 295,
+      "value": 3.8021715396110447,
+      "mean": 3.8242937853107346,
+      "sum": 1128.1666666666667,
+      "stationary_pct": 37.3,
+      "name": "Parramatta Rd at Croydon Rd",
+      "lat": -33.87325,
+      "lon": 151.12595
+    },
+    {
+      "n": 235,
+      "value": 3.6783492386726526,
+      "mean": 3.704539007092199,
+      "sum": 870.5666666666667,
+      "stationary_pct": 29.4,
+      "name": "Westfield Dr before Banks Ave",
+      "lat": -33.94501,
+      "lon": 151.22151
+    },
+    {
+      "n": 221,
+      "value": 3.676996066089693,
+      "mean": 3.7048265460030163,
+      "sum": 818.7666666666667,
+      "stationary_pct": 7.2,
+      "name": "Harris St after Fig St",
+      "lat": -33.87441,
+      "lon": 151.19931
+    },
+    {
+      "n": 215,
+      "value": 3.603885866073813,
+      "mean": 3.6314728682170543,
+      "sum": 780.7666666666667,
+      "stationary_pct": 54.4,
+      "name": "Wentworth Ave at Merchant St",
+      "lat": -33.93469,
+      "lon": 151.19469
+    }
+  ],
+  "hotspots_delay_burden": [
+    {
+      "n": 5269,
+      "value": 7600.833333333333,
+      "mean": 1.44255709495793,
+      "sum": 7600.833333333333,
+      "stationary_pct": 48.7,
+      "name": "Hyde Park",
+      "per_day_bus_min": 1186.0,
+      "lat": -33.87327,
+      "lon": 151.21015
+    },
+    {
+      "n": 2386,
+      "value": 7117.283333333333,
+      "mean": 2.9829351774238613,
+      "sum": 7117.283333333333,
+      "stationary_pct": 50.8,
+      "name": "Spit Junction",
+      "per_day_bus_min": 1110.0,
+      "lat": -33.82442,
+      "lon": 151.24102
+    },
+    {
+      "n": 7598,
+      "value": 6348.15,
+      "mean": 0.8355027638852329,
+      "sum": 6348.15,
+      "stationary_pct": 69.3,
+      "name": "Bondi Junction Station",
+      "per_day_bus_min": 990.0,
+      "lat": -33.89131,
+      "lon": 151.24912
+    },
+    {
+      "n": 1708,
+      "value": 3964.3166666666666,
+      "mean": 2.321028493364559,
+      "sum": 3964.3166666666666,
+      "stationary_pct": 41.0,
+      "name": "Burwood Station",
+      "per_day_bus_min": 618.0,
+      "lat": -33.87699,
+      "lon": 151.10373
+    },
+    {
+      "n": 1344,
+      "value": 3822.45,
+      "mean": 2.8440848214285714,
+      "sum": 3822.45,
+      "stationary_pct": 51.9,
+      "name": "Maroubra Rd at Anzac Pde",
+      "per_day_bus_min": 596.0,
+      "lat": -33.94139,
+      "lon": 151.23892
+    },
+    {
+      "n": 2574,
+      "value": 3756.7,
+      "mean": 1.4594794094794095,
+      "sum": 3756.7,
+      "stationary_pct": 45.7,
+      "name": "Broadway Shopping Centre",
+      "per_day_bus_min": 586.0,
+      "lat": -33.88443,
+      "lon": 151.19529
+    }
+  ],
+  "by_hour": {
+    "0": {
+      "n": 8104,
+      "early": 19.6,
+      "on_time": 73.6,
+      "late": 6.8
+    },
+    "1": {
+      "n": 3565,
+      "early": 19.5,
+      "on_time": 72.7,
+      "late": 7.8
+    },
+    "2": {
+      "n": 2468,
+      "early": 20.3,
+      "on_time": 73.0,
+      "late": 6.6
+    },
+    "3": {
+      "n": 2448,
+      "early": 21.5,
+      "on_time": 75.1,
+      "late": 3.4
+    },
+    "4": {
+      "n": 3094,
+      "early": 24.1,
+      "on_time": 74.0,
+      "late": 1.9
+    },
+    "5": {
+      "n": 8529,
+      "early": 21.7,
+      "on_time": 77.0,
+      "late": 1.3
+    },
+    "6": {
+      "n": 19583,
+      "early": 25.2,
+      "on_time": 72.4,
+      "late": 2.4
+    },
+    "7": {
+      "n": 36868,
+      "early": 36.3,
+      "on_time": 61.8,
+      "late": 1.9
+    },
+    "8": {
+      "n": 46872,
+      "early": 40.3,
+      "on_time": 57.8,
+      "late": 1.9
+    },
+    "9": {
+      "n": 40368,
+      "early": 29.6,
+      "on_time": 66.8,
+      "late": 3.5
+    },
+    "10": {
+      "n": 31245,
+      "early": 20.1,
+      "on_time": 69.3,
+      "late": 10.6
+    },
+    "11": {
+      "n": 31059,
+      "early": 17.0,
+      "on_time": 67.7,
+      "late": 15.3
+    },
+    "12": {
+      "n": 31243,
+      "early": 17.4,
+      "on_time": 64.7,
+      "late": 18.0
+    },
+    "13": {
+      "n": 30722,
+      "early": 19.3,
+      "on_time": 64.9,
+      "late": 15.8
+    },
+    "14": {
+      "n": 32758,
+      "early": 21.3,
+      "on_time": 66.3,
+      "late": 12.4
+    },
+    "15": {
+      "n": 37478,
+      "early": 28.0,
+      "on_time": 63.6,
+      "late": 8.4
+    },
+    "16": {
+      "n": 42801,
+      "early": 29.2,
+      "on_time": 62.6,
+      "late": 8.2
+    },
+    "17": {
+      "n": 46324,
+      "early": 30.8,
+      "on_time": 61.6,
+      "late": 7.5
+    },
+    "18": {
+      "n": 38242,
+      "early": 32.0,
+      "on_time": 63.4,
+      "late": 4.7
+    },
+    "19": {
+      "n": 26165,
+      "early": 23.2,
+      "on_time": 72.8,
+      "late": 4.1
+    },
+    "20": {
+      "n": 17772,
+      "early": 19.3,
+      "on_time": 75.2,
+      "late": 5.5
+    },
+    "21": {
+      "n": 13704,
+      "early": 15.2,
+      "on_time": 76.9,
+      "late": 7.9
+    },
+    "22": {
+      "n": 11209,
+      "early": 15.1,
+      "on_time": 77.0,
+      "late": 7.9
+    },
+    "23": {
+      "n": 9329,
+      "early": 17.8,
+      "on_time": 76.4,
+      "late": 5.8
+    }
+  },
+  "by_period": {
+    "AM peak": {
+      "n": 143691,
+      "on_time": 63.3,
+      "early": 34.2,
+      "late": 2.4,
+      "mean_late_min": 0.82
+    },
+    "Midday": {
+      "n": 157027,
+      "on_time": 66.6,
+      "early": 19.0,
+      "late": 14.4,
+      "mean_late_min": 2.58
+    },
+    "PM peak": {
+      "n": 164845,
+      "on_time": 62.8,
+      "early": 30.0,
+      "late": 7.2,
+      "mean_late_min": 1.52
+    },
+    "Evening": {
+      "n": 106387,
+      "on_time": 75.0,
+      "early": 19.6,
+      "late": 5.4,
+      "mean_late_min": 1.48
+    }
+  },
+  "burden_concentration": {
+    "top5pct_cells_burden": 40.3,
+    "top5pct_cells_readings": 41.1,
+    "cells_200m": 3766
+  },
+  "operators": [
+    {
+      "operator": "CDC NSW R4",
+      "n": 13438,
+      "on_time": 62.6,
+      "early": 33.5,
+      "late": 4.0,
+      "mean_late_min": 1.04,
+      "published": 96.6
+    },
+    {
+      "operator": "Transit Systems",
+      "n": 179458,
+      "on_time": 63.6,
+      "early": 29.6,
+      "late": 6.8,
+      "mean_late_min": 1.48,
+      "published": NaN
+    },
+    {
+      "operator": "Busways North West",
+      "n": 70360,
+      "on_time": 65.9,
+      "early": 28.4,
+      "late": 5.7,
+      "mean_late_min": 1.32,
+      "published": 93.8
+    },
+    {
+      "operator": "CDC NSW R14",
+      "n": 11281,
+      "on_time": 67.1,
+      "early": 26.5,
+      "late": 6.4,
+      "mean_late_min": 1.44,
+      "published": 94.8
+    },
+    {
+      "operator": "Transdev John Holland",
+      "n": 211396,
+      "on_time": 67.9,
+      "early": 24.1,
+      "late": 8.0,
+      "mean_late_min": 1.71,
+      "published": 96.4
+    },
+    {
+      "operator": "U-Go Mobility",
+      "n": 15870,
+      "on_time": 68.1,
+      "early": 21.2,
+      "late": 10.7,
+      "mean_late_min": 2.12,
+      "published": 94.9
+    },
+    {
+      "operator": "Keolis Downer Northern Beaches",
+      "n": 65496,
+      "on_time": 68.6,
+      "early": 20.2,
+      "late": 11.1,
+      "mean_late_min": 2.09,
+      "published": 93.8
+    },
+    {
+      "operator": "Transit Systems NSW",
+      "n": 1914,
+      "on_time": 71.7,
+      "early": 21.5,
+      "late": 6.7,
+      "mean_late_min": 1.53,
+      "published": NaN
+    }
+  ],
+  "operators_spearman_rho": -0.38,
+  "operators_gap_points": [
+    25.2,
+    34.0
+  ],
+  "weekday_by_period": {
+    "AM peak": {
+      "n": 123106,
+      "on_time": 61.7,
+      "early": 36.0,
+      "late": 2.3,
+      "mean_late_min": 0.77
+    },
+    "Midday": {
+      "n": 131045,
+      "on_time": 65.6,
+      "early": 18.4,
+      "late": 16.0,
+      "mean_late_min": 2.79
+    },
+    "PM peak": {
+      "n": 145289,
+      "on_time": 61.5,
+      "early": 31.3,
+      "late": 7.3,
+      "mean_late_min": 1.49
+    },
+    "Evening": {
+      "n": 82818,
+      "on_time": 75.3,
+      "early": 20.4,
+      "late": 4.2,
+      "mean_late_min": 1.32
+    }
+  },
+  "snapshots_per_day": {
+    "2026-10-09": 14,
+    "2026-10-10": 12,
+    "2026-10-27": 288,
+    "2026-10-28": 278,
+    "2026-10-29": 288,
+    "2026-10-30": 288,
+    "2026-10-31": 288,
+    "2026-11-01": 288,
+    "2026-11-02": 288,
+    "2026-11-03": 288,
+    "2026-11-04": 288,
+    "2026-11-05": 288,
+    "2026-11-06": 288,
+    "2026-11-07": 288,
+    "2026-11-08": 246,
+    "2026-11-09": 288,
+    "2026-11-10": 278,
+    "2026-11-11": 269,
+    "2026-11-12": 223,
+    "2026-11-13": 282,
+    "2026-11-14": 281,
+    "2026-11-15": 275,
+    "2026-11-16": 279,
+    "2026-11-17": 284,
+    "2026-11-18": 286,
+    "2026-11-19": 288,
+    "2026-11-20": 287,
+    "2026-11-21": 273,
+    "2026-11-22": 288,
+    "2026-11-23": 286,
+    "2026-11-24": 287,
+    "2026-11-25": 287,
+    "2026-11-26": 286,
+    "2026-11-27": 286,
+    "2026-11-28": 285,
+    "2026-11-29": 288,
+    "2026-11-30": 287,
+    "2026-12-01": 279,
+    "2026-12-02": 274,
+    "2026-12-03": 272,
+    "2026-12-04": 272,
+    "2026-12-05": 276,
+    "2026-12-06": 286,
+    "2026-12-07": 281,
+    "2026-12-08": 176,
+    "2026-12-09": 269,
+    "2026-12-10": 265,
+    "2026-12-11": 265,
+    "2026-12-12": 272,
+    "2026-12-13": 280,
+    "2026-12-14": 281,
+    "2026-12-15": 272,
+    "2026-12-16": 269,
+    "2026-12-17": 266,
+    "2026-12-18": 266,
+    "2026-12-19": 269,
+    "2026-12-20": 275,
+    "2026-12-21": 232,
+    "2026-12-22": 204,
+    "2026-12-23": 263,
+    "2026-12-24": 264,
+    "2026-12-25": 266
+  }
+}
